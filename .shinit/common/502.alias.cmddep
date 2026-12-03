@@ -51,7 +51,9 @@ fi;
 #
 # vim
 #
-if _shinit_which vim; then
+if _shinit_which nvim; then
+	alias vi=nvim vim=nvim;
+elif _shinit_which vim; then
 	alias vi=vim vim=vim;
 fi;
 
